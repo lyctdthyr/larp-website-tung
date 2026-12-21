@@ -1,0 +1,60 @@
+:root {
+    --silver: #CCCCCC;
+    --greyolive: #858585;
+    --irongrey: #474747;
+    --graphite: #333333;
+    --onyx: #141414;
+    --mnviolet: #2F243A;
+    --vtgrape: #444054;
+}
+
+body {
+    margin: 0;
+    cursor: url(https://img.icons8.com/color-pixels/32/cursor.png) 6 2, auto;
+    background-image: url("https://file.garden/ZWlUCY4S7Xz2vypS/archived%20backgrounds/colours/black/gryd015.jpg");
+    background-repeat: repeat;
+    font-family: Verdana;
+    color: var(--silver);
+    text-align: center;
+}
+
+.needReadable {
+    width: 1280px;
+    margin: auto;
+    padding: 1px;
+    border-left: #FFFFFF solid 6px;
+    border-right: #FFFFFF solid 6px;
+    box-shadow: #FFFFFF 0px 6px, var(--vtgrape) 0px 15px, var(--mnviolet) 0px 25px;
+    background-color: var(--onyx);
+}
+
+h1 {
+    font-size: 1200%;
+    margin-top: auto;
+    letter-spacing: 5px;
+}
+
+h2 {
+    margin-top: -155px;
+    letter-spacing: 8px;
+}
+
+h3 {
+    margin-top: 7%;
+}
+
+ul {
+    margin-top: 50px;
+    list-style-type: none;
+    padding: 10px;
+}
+
+li {
+    margin-top: 60px;
+    font-size: larger;
+}
+
+table {
+    width: 760px;
+    margin: auto;
+}
