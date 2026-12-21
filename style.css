@@ -21,10 +21,9 @@ body {
 .needReadable {
   width: 60%;
   margin: auto;
-  padding: 1px;
   border-left: #FFFFFF solid 6px;
   border-right: #FFFFFF solid 6px;
-  box-shadow: #FFFFFF 0px 6px, var(--vtgrape) 0px 15px, var(--mnviolet) 0px 25px;
+  padding: 1px;
   background-color: var(--onyx);
 }
 
